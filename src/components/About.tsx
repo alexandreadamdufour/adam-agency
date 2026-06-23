@@ -2,15 +2,10 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-
-const timeline = [
-  { year: "2015", event: "Fondation de Côtelé Paris" },
-  { year: "2018", event: "Développement retail & e-commerce" },
-  { year: "2022", event: "Accélération internationale" },
-  { year: "2025", event: "Exit — fondation d'ADAM AGENCY" },
-];
+import { useLang } from "@/context/lang";
 
 export default function About() {
+  const { t } = useLang();
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-10%" });
 
@@ -23,11 +18,10 @@ export default function About() {
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
         >
-          Le fondateur
+          {t.about.label}
         </motion.p>
 
         <div className="grid md:grid-cols-2 gap-16 md:gap-24">
-          {/* Left: name + bio */}
           <div>
             <div className="overflow-hidden">
               <motion.h2
@@ -36,7 +30,7 @@ export default function About() {
                 animate={inView ? { y: 0 } : {}}
                 transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
               >
-                Alexandre
+                {t.about.line1}
               </motion.h2>
             </div>
             <div className="overflow-hidden">
@@ -46,7 +40,7 @@ export default function About() {
                 animate={inView ? { y: 0 } : {}}
                 transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
               >
-                Dufour
+                {t.about.line2}
               </motion.h2>
             </div>
 
@@ -56,25 +50,18 @@ export default function About() {
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.7, delay: 0.4 }}
             >
-              Entrepreneur et dirigeant-cédant, Alexandre Dufour a fondé et développé
-              Côtelé Paris pendant dix ans avant de réaliser son exit en 2025. Cette
-              expérience de bout-en-bout — de l'idée à la transmission — est au cœur
-              de l'approche d'ADAM AGENCY.
+              {t.about.bio1}
             </motion.p>
-
             <motion.p
               className="mt-6 text-sm leading-8 text-[#f0ede8]/40 max-w-md"
               initial={{ opacity: 0, y: 20 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.7, delay: 0.5 }}
             >
-              Il accompagne aujourd'hui d'autres dirigeants avec la même exigence
-              opérationnelle, en investissant également dans des sociétés early-stage
-              à fort potentiel.
+              {t.about.bio2}
             </motion.p>
           </div>
 
-          {/* Right: timeline */}
           <motion.div
             className="flex flex-col justify-center"
             initial={{ opacity: 0 }}
@@ -82,7 +69,7 @@ export default function About() {
             transition={{ duration: 0.6, delay: 0.5 }}
           >
             <div className="relative pl-6 border-l border-white/8">
-              {timeline.map((item, i) => (
+              {t.about.timeline.map((item, i) => (
                 <motion.div
                   key={item.year}
                   className="mb-10 last:mb-0"
@@ -94,7 +81,6 @@ export default function About() {
                   <p className="mt-1 text-sm text-[#f0ede8]/60">{item.event}</p>
                 </motion.div>
               ))}
-              {/* Animated line */}
               <motion.div
                 className="absolute left-0 top-0 w-px bg-[#c8b89a]/30"
                 initial={{ height: 0 }}
