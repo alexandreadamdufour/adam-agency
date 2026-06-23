@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
+import { LangProvider } from "@/context/lang";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -29,7 +30,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr" className={`${geistSans.variable} h-full`}>
-      <body className="min-h-full bg-[#0a0a0a] text-[#f0ede8]">{children}</body>
+      <body className="min-h-full bg-[#0a0a0a] text-[#f0ede8]">
+        <LangProvider>{children}</LangProvider>
+      </body>
     </html>
   );
 }

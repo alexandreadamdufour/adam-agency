@@ -2,11 +2,14 @@
 
 import { useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
+import { useLang } from "@/context/lang";
 
 export default function Contact() {
+  const { t } = useLang();
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-10%" });
   const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
+  const f = t.contact.form;
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -24,11 +27,10 @@ export default function Contact() {
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
         >
-          Contact
+          {t.contact.label}
         </motion.p>
 
         <div className="grid md:grid-cols-2 gap-16 md:gap-24">
-          {/* Left */}
           <div>
             <div className="overflow-hidden">
               <motion.h2
@@ -37,7 +39,7 @@ export default function Contact() {
                 animate={inView ? { y: 0 } : {}}
                 transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
               >
-                Parlons-en.
+                {t.contact.headline}
               </motion.h2>
             </div>
             <motion.p
@@ -46,8 +48,7 @@ export default function Contact() {
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.7, delay: 0.3 }}
             >
-              Vous êtes dirigeant, fondateur ou investisseur ? Échangeons sur vos
-              enjeux stratégiques et vos projets de transition.
+              {t.contact.sub}
             </motion.p>
             <motion.div
               className="mt-12 space-y-4"
@@ -57,15 +58,14 @@ export default function Contact() {
             >
               <a
                 href="mailto:contact@adamagency.fr"
-                className="block text-sm text-[#f0ede8]/50 hover:text-[#c8b89a] transition-colors tracking-wide"
+                className="block text-sm text-[#f0ede8]/50 hover:text-[#3b82f6] transition-colors tracking-wide"
               >
                 contact@adamagency.fr
               </a>
-              <p className="text-sm text-[#f0ede8]/30 tracking-wide">Paris, France</p>
+              <p className="text-sm text-[#f0ede8]/30 tracking-wide">{t.contact.location}</p>
             </motion.div>
           </div>
 
-          {/* Right: form */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -74,17 +74,17 @@ export default function Contact() {
             {status === "sent" ? (
               <div className="h-full flex items-center">
                 <div>
-                  <p className="text-2xl font-bold tracking-tight text-[#f0ede8]">Message envoyé.</p>
-                  <p className="mt-3 text-sm text-[#f0ede8]/40">Nous reviendrons vers vous rapidement.</p>
+                  <p className="text-2xl font-bold tracking-tight text-[#f0ede8]">{f.successTitle}</p>
+                  <p className="mt-3 text-sm text-[#f0ede8]/40">{f.successSub}</p>
                 </div>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-6">
                 {[
-                  { name: "name", label: "Nom", type: "text", placeholder: "Alexandre Dufour" },
-                  { name: "email", label: "Email", type: "email", placeholder: "contact@exemple.fr" },
+                  { name: "name", label: f.name, type: "text", placeholder: f.namePlaceholder },
+                  { name: "email", label: f.email, type: "email", placeholder: f.emailPlaceholder },
                 ].map((field) => (
-                  <div key={field.name} className="group">
+                  <div key={field.name}>
                     <label className="block text-xs tracking-[0.2em] uppercase text-[#f0ede8]/30 mb-3">
                       {field.label}
                     </label>
@@ -93,28 +93,28 @@ export default function Contact() {
                       name={field.name}
                       required
                       placeholder={field.placeholder}
-                      className="w-full bg-transparent border-b border-white/10 py-3 text-sm text-[#f0ede8] placeholder:text-[#f0ede8]/20 focus:outline-none focus:border-[#c8b89a] transition-colors duration-300"
+                      className="w-full bg-transparent border-b border-white/10 py-3 text-sm text-[#f0ede8] placeholder:text-[#f0ede8]/20 focus:outline-none focus:border-[#3b82f6] transition-colors duration-300"
                     />
                   </div>
                 ))}
-                <div className="group">
+                <div>
                   <label className="block text-xs tracking-[0.2em] uppercase text-[#f0ede8]/30 mb-3">
-                    Message
+                    {f.message}
                   </label>
                   <textarea
                     name="message"
                     required
                     rows={4}
-                    placeholder="Décrivez votre projet..."
-                    className="w-full bg-transparent border-b border-white/10 py-3 text-sm text-[#f0ede8] placeholder:text-[#f0ede8]/20 focus:outline-none focus:border-[#c8b89a] transition-colors duration-300 resize-none"
+                    placeholder={f.messagePlaceholder}
+                    className="w-full bg-transparent border-b border-white/10 py-3 text-sm text-[#f0ede8] placeholder:text-[#f0ede8]/20 focus:outline-none focus:border-[#3b82f6] transition-colors duration-300 resize-none"
                   />
                 </div>
                 <button
                   type="submit"
                   disabled={status === "sending"}
-                  className="mt-4 group inline-flex items-center gap-3 text-sm tracking-[0.15em] uppercase text-[#f0ede8] border border-[#f0ede8]/20 px-8 py-4 hover:border-[#c8b89a] hover:text-[#c8b89a] transition-colors duration-300 disabled:opacity-50"
+                  className="mt-4 group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#3b82f6] hover:bg-[#2563eb] text-white text-sm tracking-[0.12em] uppercase font-semibold transition-colors duration-200 disabled:opacity-50 shadow-lg shadow-blue-500/20"
                 >
-                  {status === "sending" ? "Envoi..." : "Envoyer"}
+                  {status === "sending" ? f.sending : f.send}
                   <span className="inline-block transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </button>
               </form>
