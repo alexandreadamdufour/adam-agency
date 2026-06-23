@@ -112,7 +112,7 @@ export default function Contact() {
                 <button
                   type="submit"
                   disabled={status === "sending"}
-                  className="mt-4 group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#3b82f6] hover:bg-[#2563eb] text-white text-sm tracking-[0.12em] uppercase font-semibold transition-colors duration-200 disabled:opacity-50 shadow-lg shadow-blue-500/20"
+                  className="mt-4 group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#f0ede8] hover:bg-white text-[#0a0a0a] text-sm tracking-[0.12em] uppercase font-semibold transition-colors duration-200 disabled:opacity-50"
                 >
                   {status === "sending" ? f.sending : f.send}
                   <span className="inline-block transition-transform duration-300 group-hover:translate-x-1">→</span>

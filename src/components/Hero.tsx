@@ -39,7 +39,7 @@ export default function Hero() {
 
         <div className="overflow-hidden">
           <motion.h1
-            className="text-[clamp(3rem,10vw,10rem)] font-bold leading-[0.9] tracking-tighter text-[#f0ede8]"
+            className="text-[clamp(2rem,6vw,7rem)] font-bold leading-[1] tracking-tighter text-[#f0ede8]"
             initial={{ y: "100%" }}
             animate={{ y: 0 }}
             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
@@ -49,7 +49,7 @@ export default function Hero() {
         </div>
         <div className="overflow-hidden">
           <motion.h1
-            className="text-[clamp(3rem,10vw,10rem)] font-bold leading-[0.9] tracking-tighter text-[#f0ede8]/20 italic"
+            className="text-[clamp(2rem,6vw,7rem)] font-bold leading-[1] tracking-tighter text-[#f0ede8]/20 italic"
             initial={{ y: "100%" }}
             animate={{ y: 0 }}
             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.45 }}
@@ -75,7 +75,7 @@ export default function Hero() {
         >
           <a
             href="#contact"
-            className="group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#3b82f6] hover:bg-[#2563eb] text-white text-sm tracking-[0.12em] uppercase font-semibold transition-colors duration-200 shadow-lg shadow-blue-500/20"
+            className="group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#f0ede8] hover:bg-white text-[#0a0a0a] text-sm tracking-[0.12em] uppercase font-semibold transition-colors duration-200"
           >
             {t.hero.cta}
             <span className="inline-block transition-transform duration-300 group-hover:translate-x-1">→</span>

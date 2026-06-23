@@ -8,12 +8,12 @@ const servicesDropdown = {
   fr: [
     { label: "Stratégie", href: "#services" },
     { label: "Opérations", href: "#services" },
-    { label: "Transmission PME", href: "#services" },
+    { label: "Transmission", href: "#services" },
   ],
   en: [
     { label: "Strategy", href: "#services" },
     { label: "Operations", href: "#services" },
-    { label: "SME Transition", href: "#services" },
+    { label: "Transition", href: "#services" },
   ],
 };
 
@@ -36,7 +36,6 @@ export default function Nav() {
       hasDropdown: true,
     },
     { href: "#apropos", label: t.nav.apropos },
-    { href: "#participations", label: t.nav.participations },
     { href: "#contact", label: t.nav.contact },
   ];
 
@@ -134,7 +133,7 @@ export default function Nav() {
           {/* CTA pill */}
           <a
             href="#contact"
-            className="px-5 py-2 rounded-full bg-[#3b82f6] hover:bg-[#2563eb] text-white text-xs tracking-[0.12em] uppercase font-semibold transition-colors duration-200 shadow-lg shadow-blue-500/20"
+            className="px-5 py-2 rounded-full bg-[#f0ede8] hover:bg-white text-[#0a0a0a] text-xs tracking-[0.12em] uppercase font-semibold transition-colors duration-200"
           >
             {t.nav.cta}
           </a>
@@ -198,7 +197,7 @@ export default function Nav() {
                 <a
                   href="#contact"
                   onClick={() => setMobileOpen(false)}
-                  className="px-5 py-2 rounded-full bg-[#3b82f6] text-white text-xs tracking-[0.12em] uppercase font-semibold"
+                  className="px-5 py-2 rounded-full bg-[#f0ede8] text-[#0a0a0a] text-xs tracking-[0.12em] uppercase font-semibold"
                 >
                   {t.nav.cta}
                 </a>

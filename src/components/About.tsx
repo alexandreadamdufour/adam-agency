@@ -60,6 +60,15 @@ export default function About() {
             >
               {t.about.bio2}
             </motion.p>
+
+            <motion.blockquote
+              className="mt-10 border-l-2 border-[#c8b89a]/40 pl-6 text-sm leading-8 text-[#f0ede8]/60 max-w-md italic"
+              initial={{ opacity: 0, y: 20 }}
+              animate={inView ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 0.7, delay: 0.65 }}
+            >
+              {t.about.manifesto}
+            </motion.blockquote>
           </div>
 
           <motion.div
