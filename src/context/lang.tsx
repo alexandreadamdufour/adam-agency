@@ -9,15 +9,14 @@ const translations = {
     nav: {
       services: "Services",
       apropos: "À propos",
-      participations: "Participations",
       contact: "Contact",
       cta: "Contactez-nous",
     },
     hero: {
       eyebrow: "Stratégie · Opérations · Transmission",
-      line1: "Créer",
-      line2: "de la valeur.",
-      sub: "ADAM AGENCY accompagne les dirigeants et fondateurs dans leurs transitions stratégiques — de la croissance à la cession.",
+      line1: "L'opérateur que les dirigeants",
+      line2: "appellent quand ça compte.",
+      sub: "Fondateur-cédant. Je sais ce que coûte une transmission ratée — et comment l'éviter.",
       cta: "Prendre contact",
       discover: "Découvrir",
     },
@@ -28,22 +27,22 @@ const translations = {
           number: "01",
           title: "Stratégie",
           description:
-            "Diagnostic, positionnement et feuille de route. Nous travaillons avec les dirigeants pour clarifier la vision, aligner les équipes et définir les priorités qui créent de la valeur.",
-          tags: ["Diagnostic", "Vision", "Roadmap"],
+            "Diagnostic, repositionnement et plan de croissance pour dirigeants de PME. Clarifier les priorités, aligner l'organisation, accélérer l'exécution.",
+          tags: ["Diagnostic", "Repositionnement", "Croissance"],
         },
         {
           number: "02",
           title: "Opérations",
           description:
-            "Exécution et transformation. Structure organisationnelle, processus, pilotage de la performance — nous intervenons au cœur des opérations pour accélérer la mise en œuvre.",
-          tags: ["Organisation", "Performance", "Transformation"],
+            "Structuration, recrutements clés et pilotage de transition. Intervenir là où ça bloque, sans attendre.",
+          tags: ["Structuration", "Recrutement", "Transition"],
         },
         {
           number: "03",
-          title: "Transmission PME",
+          title: "Transmission",
           description:
-            "Accompagnement des dirigeants-cédants tout au long du processus de cession : préparation, valorisation, structuration et accompagnement post-transmission.",
-          tags: ["Cession", "Valorisation", "Transition"],
+            "Des deux côtés de la table. Accompagnement des cédants dans la préparation de leur sortie — valorisation, structuration, timing. Et des repreneurs dans la structuration de leur reprise — due diligence opérationnelle, 100 premiers jours, intégration.",
+          tags: ["Cession", "Valorisation", "Reprise"],
         },
       ],
     },
@@ -53,6 +52,8 @@ const translations = {
       line2: "Dufour",
       bio1: "Entrepreneur et dirigeant-cédant, Alexandre Dufour a fondé et développé Côtelé Paris pendant dix ans avant de réaliser son exit en 2025. Cette expérience de bout-en-bout — de l'idée à la transmission — est au cœur de l'approche d'ADAM AGENCY.",
       bio2: "Il accompagne aujourd'hui d'autres dirigeants avec la même exigence opérationnelle, en investissant également dans des sociétés early-stage à fort potentiel.",
+      manifesto:
+        "La transmission des PME françaises est la grande question industrielle de la décennie. 700 000 entreprises à transmettre d'ici 2035. Des milliers de savoir-faire qui disparaissent faute de repreneur ou de préparation. J'ai vécu cette transition de l'intérieur. ADAM AGENCY existe pour que ces passages se fassent bien.",
       timeline: [
         { year: "2015", event: "Fondation de Côtelé Paris" },
         { year: "2018", event: "Développement retail & e-commerce" },
@@ -60,17 +61,9 @@ const translations = {
         { year: "2025", event: "Exit — fondation d'ADAM AGENCY" },
       ],
     },
-    portfolio: {
-      label: "Participations",
-      headline: "6 sociétés early-stage.",
-      companies: [
-        { name: "Entreprise I", sector: "Tech B2B", stage: "Seed", description: "SaaS vertical pour les PME industrielles." },
-        { name: "Entreprise II", sector: "Retail", stage: "Série A", description: "Marque DTC positionnée sur l'artisanat français." },
-        { name: "Entreprise III", sector: "Fintech", stage: "Pre-seed", description: "Outils de pilotage financier pour dirigeants-cédants." },
-        { name: "Entreprise IV", sector: "EdTech", stage: "Seed", description: "Formation accélérée pour la transmission d'entreprise." },
-        { name: "Entreprise V", sector: "Marketplace", stage: "Seed", description: "Mise en relation dirigeants et repreneurs qualifiés." },
-        { name: "Entreprise VI", sector: "PropTech", stage: "Pre-seed", description: "Optimisation du patrimoine professionnel des cédants." },
-      ],
+    press: {
+      label: "Ils en parlent",
+      outlets: ["BFM Business", "France Inter", "Les Échos", "Institut Sapiens"],
     },
     contact: {
       label: "Contact",
@@ -95,15 +88,14 @@ const translations = {
     nav: {
       services: "Services",
       apropos: "About",
-      participations: "Portfolio",
       contact: "Contact",
       cta: "Get in touch",
     },
     hero: {
       eyebrow: "Strategy · Operations · Transition",
-      line1: "Creating",
-      line2: "lasting value.",
-      sub: "ADAM AGENCY guides founders and executives through strategic transitions — from growth to exit.",
+      line1: "The operator founders call",
+      line2: "when it matters.",
+      sub: "Founder and exitor. I know what a failed transition costs — and how to avoid it.",
       cta: "Get in touch",
       discover: "Explore",
     },
@@ -114,22 +106,22 @@ const translations = {
           number: "01",
           title: "Strategy",
           description:
-            "Diagnosis, positioning, and roadmap. We work with executives to clarify vision, align teams, and set priorities that create lasting value.",
-          tags: ["Diagnosis", "Vision", "Roadmap"],
+            "Diagnosis, repositioning, and growth plan for SME executives. Clarify priorities, align the organisation, accelerate execution.",
+          tags: ["Diagnosis", "Repositioning", "Growth"],
         },
         {
           number: "02",
           title: "Operations",
           description:
-            "Execution and transformation. Org structure, processes, performance management — we work at the core of operations to accelerate delivery.",
-          tags: ["Organisation", "Performance", "Transformation"],
+            "Structuring, key hires, and transition management. Step in where things are blocked — without delay.",
+          tags: ["Structuring", "Hiring", "Transition"],
         },
         {
           number: "03",
-          title: "SME Transition",
+          title: "Transition",
           description:
-            "End-to-end support for owner-executives through the sale process: preparation, valuation, structuring, and post-transaction transition.",
-          tags: ["Exit", "Valuation", "Transition"],
+            "On both sides of the table. Supporting sellers through their exit — valuation, structuring, timing. And buyers through their acquisition — operational due diligence, first 100 days, integration.",
+          tags: ["Exit", "Valuation", "Acquisition"],
         },
       ],
     },
@@ -139,6 +131,8 @@ const translations = {
       line2: "Dufour",
       bio1: "Entrepreneur and exiting founder, Alexandre Dufour built and scaled Côtelé Paris over ten years before completing his exit in 2025. This end-to-end experience — from idea to transaction — is at the heart of ADAM AGENCY's approach.",
       bio2: "He now works with other executives with the same operational rigour, while also investing in high-potential early-stage companies.",
+      manifesto:
+        "The transmission of French SMEs is the defining industrial challenge of the decade. 700,000 businesses to transfer by 2035. Thousands of skills and know-how lost for want of a buyer or preparation. I lived this transition from the inside. ADAM AGENCY exists to make sure these handovers happen well.",
       timeline: [
         { year: "2015", event: "Founded Côtelé Paris" },
         { year: "2018", event: "Retail & e-commerce development" },
@@ -146,17 +140,9 @@ const translations = {
         { year: "2025", event: "Exit — founding of ADAM AGENCY" },
       ],
     },
-    portfolio: {
-      label: "Portfolio",
-      headline: "6 early-stage companies.",
-      companies: [
-        { name: "Company I", sector: "B2B Tech", stage: "Seed", description: "Vertical SaaS for industrial SMEs." },
-        { name: "Company II", sector: "Retail", stage: "Series A", description: "DTC brand focused on French craftsmanship." },
-        { name: "Company III", sector: "Fintech", stage: "Pre-seed", description: "Financial management tools for exiting founders." },
-        { name: "Company IV", sector: "EdTech", stage: "Seed", description: "Accelerated training for business transitions." },
-        { name: "Company V", sector: "Marketplace", stage: "Seed", description: "Connecting qualified executives and acquirers." },
-        { name: "Company VI", sector: "PropTech", stage: "Pre-seed", description: "Professional asset optimisation for sellers." },
-      ],
+    press: {
+      label: "As seen in",
+      outlets: ["BFM Business", "France Inter", "Les Échos", "Institut Sapiens"],
     },
     contact: {
       label: "Contact",
@@ -179,13 +165,12 @@ const translations = {
   },
 } as const;
 
-// Widen to string so both fr and en keys are assignable
 export type Translations = {
-  nav: { services: string; apropos: string; participations: string; contact: string; cta: string };
+  nav: { services: string; apropos: string; contact: string; cta: string };
   hero: { eyebrow: string; line1: string; line2: string; sub: string; cta: string; discover: string };
   services: { label: string; items: { number: string; title: string; description: string; tags: string[] }[] };
-  about: { label: string; line1: string; line2: string; bio1: string; bio2: string; timeline: { year: string; event: string }[] };
-  portfolio: { label: string; headline: string; companies: { name: string; sector: string; stage: string; description: string }[] };
+  about: { label: string; line1: string; line2: string; bio1: string; bio2: string; manifesto: string; timeline: { year: string; event: string }[] };
+  press: { label: string; outlets: string[] };
   contact: { label: string; headline: string; sub: string; location: string; form: { name: string; namePlaceholder: string; email: string; emailPlaceholder: string; message: string; messagePlaceholder: string; send: string; sending: string; successTitle: string; successSub: string } };
 };
 

@@ -30,7 +30,7 @@ export default function Services() {
             transition={{ duration: 0.7, delay: i * 0.15, ease: [0.16, 1, 0.3, 1] }}
           >
             <span className="text-xs text-[#f0ede8]/20 tracking-[0.2em]">{s.number}</span>
-            <h2 className="mt-6 text-4xl md:text-5xl font-bold tracking-tighter text-[#f0ede8] group-hover:text-[#3b82f6] transition-colors duration-500">
+            <h2 className="mt-6 text-4xl md:text-5xl font-bold tracking-tighter text-[#f0ede8] group-hover:text-[#c8b89a] transition-colors duration-500">
               {s.title}
             </h2>
             <p className="mt-6 text-sm leading-7 text-[#f0ede8]/40">{s.description}</p>

@@ -11,7 +11,6 @@ export default function Footer() {
           {[
             { href: "#services", label: "Services" },
             { href: "#apropos", label: "À propos" },
-            { href: "#participations", label: "Participations" },
             { href: "#contact", label: "Contact" },
           ].map((l) => (
             <a
